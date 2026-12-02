@@ -63,15 +63,24 @@ h3{font-size:1.3rem;margin-bottom:8px}
 .contact dd{font:1.2rem var(--serif)}
 footer{padding:28px 0;font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
-.hero-img{margin:0;position:relative;isolation:isolate;background:#1d4f9f;aspect-ratio:4/5;overflow:hidden}
-.hero-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:55% center;filter:grayscale(1) contrast(1.05) brightness(1.2);mix-blend-mode:multiply}
+
+/* Hero de fondo completo en blanco y negro con filtro azul */
+#inicio{position:relative;overflow:hidden;isolation:isolate;background:#1d4f9f;color:var(--white);padding:120px 0 112px}
+#inicio::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(22,35,59,.68) 0%,rgba(22,35,59,.35) 55%,rgba(22,35,59,.12) 100%)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(1) contrast(1.1) brightness(1.25);mix-blend-mode:multiply;z-index:0}
+#inicio .wrap{position:relative;z-index:2}
+#inicio .label{color:#d2b46f}
+#inicio .lead,#inicio .stats span{color:rgba(255,255,255,.9)}
+#inicio .btn{background:var(--white);color:var(--ink);border-color:var(--white)}
+#inicio .btn:hover{background:var(--brass);border-color:var(--brass);color:var(--white)}
+#inicio .btn.alt{background:transparent;color:var(--white);border-color:rgba(255,255,255,.75)}
+#inicio .btn.alt:hover{background:var(--brass);border-color:var(--brass)}
+
 .addr{font:1.2rem/1.4 var(--serif);font-style:normal}
 .addr a{font:.9rem var(--sans);display:inline-block;margin-top:8px;color:var(--brass)}
 .map{margin-top:8px;border:1px solid var(--line);height:340px}
 .map iframe{display:block;width:100%;height:100%;border:0}
-@media(max-width:820px){.hero{grid-template-columns:1fr;gap:36px}.hero-img{aspect-ratio:16/10}}
-@media(max-width:640px){nav a{margin:0 14px 0 0}section{padding:60px 0}}
+@media(max-width:640px){nav a{margin:0 14px 0 0}section{padding:60px 0}#inicio{padding:84px 0 76px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -82,16 +91,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </div></header>
 
 <main>
-<section id="inicio"><div class="wrap hero">
-<div class="hero-text">
+<section id="inicio">
+<img class="hero-bg" src="hero.jpg" alt="" aria-hidden="true" width="1600" height="1067" fetchpriority="high">
+<div class="wrap">
 <p class="label">MD Consultoría &amp; Litigio S.C.</p>
 <h1>Soluciones técnicas para retos administrativos y fiscales.</h1>
 <p class="lead">MD Consultoría &amp; Litigio S.C. es un despacho especializado en litigio estratégico, controversias fiscales y administrativas, así como consultoría. Combinamos análisis técnico, estrategia jurídica y acompañamiento integral.</p>
 <a class="btn" href="mailto:ichamberlain@lcmdlegal.com">Solicitar consulta</a><a class="btn alt" href="#practica">Áreas de práctica</a>
 <div class="stats"><div><b>35+</b><span>Años de experiencia</span></div><div><b>4</b><span>Áreas de práctica</span></div><div><b>CDMX</b><span>Ciudad de México</span></div></div>
 </div>
-<figure class="hero-img"><img src="img/hero.jpg" alt="Vista aérea de Bosques de las Lomas, Ciudad de México" width="1600" height="1067" fetchpriority="high"></figure>
-</div></section>
+</section>
 
 <section id="practica"><div class="wrap">
 <p class="label">Capítulo 02 · Práctica</p>
