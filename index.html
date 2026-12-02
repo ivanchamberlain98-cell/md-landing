@@ -64,7 +64,8 @@ h3{font-size:1.3rem;margin-bottom:8px}
 .contact dd{font:1.2rem var(--serif)}
 footer{padding:28px 0;font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-
+<!-- Usa "hero.jpg" si está junto a index.html, o "img/hero.jpg" si está en la carpeta img -->
+<img class="hero-bg" src="hero.jpg" alt="" aria-hidden="true" width="1600" height="1067" fetchpriority="high">
 /* Hero de fondo completo en blanco y negro con filtro azul */
 #inicio{position:relative;overflow:hidden;isolation:isolate;background:#1d4f9f;color:var(--white);padding:120px 0 112px}
 #inicio::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(18,32,49,.86) 0%,rgba(22,35,59,.72) 55%,rgba(22,35,59,.52) 100%)}
@@ -125,9 +126,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <p class="intro" style="margin-bottom:0">El equipo combina trayectorias en el sector público —SHCP, SAT, Procuraduría Fiscal— firmas internacionales y litigio especializado.</p>
 <div class="team">
 <article class="person"><div class="ini" aria-hidden="true">LM</div><h3>Luis Carlos Moreno Durazo</h3><p class="role">Socio Director</p><p class="edu">Escuela Libre de Derecho · UNAM · ITAM</p></article>
-<article class="person"><div class="ini" aria-hidden="true">AP</div><h3>Aldo Pacheco Ávila</h3><p class="role">Asociado</p><p class="edu">Escuela Libre de Derecho </p></article>
-<article class="person"><div class="ini" aria-hidden="true">IC</div><h3>Iván Chamberlain Moreno</h3><p class="role">Asociado</p><p class="edu">Universidad Panamericana</p></article>
 <article class="person"><div class="ini" aria-hidden="true">GS</div><h3>Gerardo Sánchez Henkel F. M.</h3><p class="role">Of Counsel</p><p class="edu">Escuela Libre de Derecho</p></article>
+<article class="person"><div class="ini" aria-hidden="true">IC</div><h3>Iván Chamberlain Moreno</h3><p class="role">Asociado</p><p class="edu">Universidad Panamericana</p></article>
+<article class="person"><div class="ini" aria-hidden="true">AP</div><h3>Aldo Pacheco Ávila</h3><p class="role">Asociado</p><p class="edu">Escuela Libre de Derecho </p></article>
 </div></div></section>
 
 <section id="contacto"><div class="wrap">
